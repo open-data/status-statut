@@ -252,7 +252,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.59%",
-    "uptimeYear": "10.86%",
+    "uptimeYear": "10.88%",
     "time": 700,
     "timeDay": 162,
     "timeWeek": 198,
@@ -598,11 +598,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/open.canada.ca.ico",
     "slug": "ati-search-details",
     "status": "up",
-    "uptime": "40.07%",
+    "uptime": "40.08%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "97.92%",
-    "uptimeYear": "10.84%",
+    "uptimeYear": "10.86%",
     "time": 1455,
     "timeDay": 983,
     "timeWeek": 992,
@@ -970,11 +970,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/open.canada.ca.ico",
     "slug": "ckan-datastore-api",
     "status": "down",
-    "uptime": "98.68%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "98.68%",
+    "uptime": "98.57%",
+    "uptimeDay": "95.43%",
+    "uptimeWeek": "99.35%",
+    "uptimeMonth": "99.85%",
+    "uptimeYear": "98.57%",
     "time": 1158,
     "timeDay": 379,
     "timeWeek": 553,
@@ -983,7 +983,7 @@
     "dailyMinutesDown": {
       "2026-11-07": 300,
       "2026-11-08": 474,
-      "2026-12-11": 1
+      "2026-12-11": 66
     }
   },
   {
